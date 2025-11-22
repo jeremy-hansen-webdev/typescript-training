@@ -1,0 +1,8 @@
+{
+    "name": "typescript-training",
+    "version": "1.0.0",
+    "type": "commonjs",
+    "scripts": {
+        "build": "tsc"
+    }
+}
